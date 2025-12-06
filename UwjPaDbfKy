@@ -1,0 +1,11 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple']
+animals = ['dog', 'cat', 'rabbit', 'snake', 'elephant', 'lion']
+
+random_color = random.choice(colors)
+random_animal = random.choice(animals)
+
+print(f"My favorite color is {random_color} and my favorite animal is {random_animal}.")
+```
